@@ -11,14 +11,14 @@
   <circle cx="44" cy="20" r="6" fill="#febc2e"/>
   <circle cx="64" cy="20" r="6" fill="#28c840"/>
   <g class="m">
-    <text x="976" y="25" font-size="12" fill="#6e7681" text-anchor="end">guest@fleck:~</text>
-    <text x="26" y="56" font-size="16" fill="#3ddc84">guest@fleck:~$</text>
-    <rect class="blink" x="166" y="52" width="10" height="3" fill="#e6edf3"/>
+    <text x="976" y="25" font-size="12" fill="#6e7681" text-anchor="end">guest@hfc-mikey:~</text>
+    <text x="26" y="56" font-size="16" fill="#3ddc84">guest@hfc-mikey:~$</text>
+    <rect class="blink" x="204" y="52" width="10" height="3" fill="#e6edf3"/>
     <text x="26" y="88" font-size="14" fill="#8b949e" font-style="italic">Unknown by design. Open to collaboration.</text>
 
     <line x1="710" y1="79" x2="810" y2="79" stroke="#30363d"/>
     <text x="842" y="85" font-size="16" fill="#6e7681">[</text>
-    <text x="898" y="85" font-size="14" fill="#8b949e" text-anchor="middle" letter-spacing="2">FLECK.NULL</text>
+    <text x="898" y="85" font-size="14" fill="#8b949e" text-anchor="middle" letter-spacing="2">HFC-MIKEY</text>
     <text x="944" y="85" font-size="16" fill="#6e7681">]</text>
   </g>
 </svg>

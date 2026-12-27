@@ -48,11 +48,11 @@
   </g>
 
   <g class="m">
-    <text x="36" y="40" font-size="14" fill="#c9d1d9"><tspan fill="#3ddc84">&gt;</tspan> mikey.x.linux@hfc-mikey:~</text>
+    <text x="36" y="40" font-size="14" fill="#c9d1d9"><tspan fill="#3ddc84">&gt;</tspan> mikey.x.linux@mjz-mikey:~</text>
     <text x="964" y="40" font-size="12" fill="#8b949e" text-anchor="end" letter-spacing="1.5">LINUX  /  AUTOMATION  /  AI  /  OPEN SOURCE</text>
 
     <text x="34" y="150" font-size="78" font-weight="800" letter-spacing="2">
-      <tspan fill="#e6edf3">HFC</tspan><tspan fill="#3ddc84">-MIKEY</tspan><tspan class="blink" fill="#3ddc84">_</tspan>
+      <tspan fill="#e6edf3">MJZ</tspan><tspan fill="#3ddc84">-MIKEY</tspan><tspan class="blink" fill="#3ddc84">_</tspan>
     </text>
     <text x="40" y="192" font-size="18" fill="#8b949e" letter-spacing="5">/ // OFFLINE. EVOLVING.</text>
 
@@ -60,7 +60,7 @@
     <text x="50" y="243" font-size="14" fill="#e6edf3" letter-spacing="3">BUILD. LEARN. REPEAT.</text>
     <line x1="290" y1="238" x2="540" y2="238" stroke="#30363d"/>
 
-    <text x="900" y="245" font-size="12" fill="#c9d1d9" text-anchor="end">01001000 01001101</text>
+    <text x="900" y="245" font-size="12" fill="#c9d1d9" text-anchor="end">01001101 01001101</text>
     <rect class="blink" x="908" y="242" width="12" height="3" fill="#3ddc84"/>
   </g>
 </svg>

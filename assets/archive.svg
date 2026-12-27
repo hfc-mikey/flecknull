@@ -31,7 +31,7 @@
 
     <!-- row 1 -->
     <text x="22" y="117" fill="#8b949e" font-size="14">&gt;</text>
-    <text class="n" x="54" y="117">hfc-mikey-linux-toolkit</text>
+    <text class="n" x="54" y="117">mjz-mikey-linux-toolkit</text>
     <path transform="translate(36 0)" d="M247 106h-6v12h12v-6M248 105h6v6M254 105l-7 7" fill="none" stroke="#3ddc84" stroke-width="1.5"/>
     <text class="d" x="322" y="117">Linux diagnostics and administration utilities</text>
     <circle class="pulse" cx="818" cy="112" r="5" fill="#3ddc84"/>
@@ -39,7 +39,7 @@
 
     <!-- row 2 -->
     <text x="22" y="160" fill="#8b949e" font-size="14">&gt;</text>
-    <text class="n" x="54" y="160">hfc-mikey-ai</text>
+    <text class="n" x="54" y="160">mjz-mikey-ai</text>
     <path transform="translate(36 0)" d="M150 149h-6v12h12v-6M151 148h6v6M157 148l-7 7" fill="none" stroke="#3ddc84" stroke-width="1.5"/>
     <text class="d" x="322" y="160">Modular personal AI assistant</text>
     <circle cx="818" cy="155" r="5" fill="#8b949e"/>
